@@ -1,0 +1,6 @@
+{
+  "name": "Fatima Portfolio",
+  "description": "A premium, minimalist, and visually stunning personal portfolio website for Fatima, a UI/UX Designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
