@@ -1,11 +1,18 @@
 import { Project, SkillCategory, ProcessStep, Testimonial, ExperienceItem } from './types';
 
+// Import local images as assets so Vite bundles and resolves them correctly in production
+import avatarImg from './assets/images/fatima_avatar_1782233360216.jpg';
+import ecommerceImg from './assets/images/ecommerce_mockup_1782233386137.jpg';
+import bankingImg from './assets/images/banking_mockup_1782233410810.jpg';
+import healthcareImg from './assets/images/healthcare_mockup_1782233432897.jpg';
+import travelImg from './assets/images/travel_mockup_1782233458132.jpg';
+
 export const PERSONAL_INFO = {
   name: 'Fatima',
   role: 'UI/UX Designer',
   headline: "Hi, I'm Fatima — UI/UX Designer Creating Meaningful Digital Experiences",
   subheadline: 'I design intuitive, user-centered interfaces that transform complex problems into simple and engaging experiences.',
-  avatarUrl: '/src/assets/images/fatima_avatar_1782233360216.jpg',
+  avatarUrl: avatarImg,
   about: 'I am a passionate UI/UX Designer specializing in user research, wireframing, prototyping, interaction design, and design systems. My goal is to create seamless digital experiences that balance user needs with business objectives. I focus on usability, accessibility, and modern design principles to build products people love to use.',
   experienceYears: '1+ Years',
   location: 'Lahore, Pakistan (Available Worldwide)',
@@ -121,7 +128,7 @@ export const PROJECTS: Project[] = [
     role: 'UI/UX Designer',
     category: 'Mobile',
     description: 'Designed a modern e-commerce mobile application focused on improving product discovery and increasing conversion rates.',
-    imageUrl: '/src/assets/images/ecommerce_mockup_1782233386137.jpg',
+    imageUrl: ecommerceImg,
     duration: '4 Months (2026)',
     client: 'ShopSwift Retail Co.',
     responsibilities: [
@@ -162,7 +169,7 @@ export const PROJECTS: Project[] = [
     role: 'Product Designer',
     category: 'Dashboard',
     description: 'Created a responsive financial dashboard that helps users manage accounts, track spending, and monitor transactions.',
-    imageUrl: '/src/assets/images/banking_mockup_1782233410810.jpg',
+    imageUrl: bankingImg,
     duration: '6 Months (2025)',
     client: 'Velo Financial Group',
     responsibilities: [
@@ -199,7 +206,7 @@ export const PROJECTS: Project[] = [
     role: 'UI/UX Designer',
     category: 'Mobile',
     description: 'Designed an appointment booking platform that allows patients to schedule consultations with healthcare professionals.',
-    imageUrl: '/src/assets/images/healthcare_mockup_1782233432897.jpg',
+    imageUrl: healthcareImg,
     duration: '3 Months (2025)',
     client: 'CareSync Medical Inc.',
     responsibilities: [
@@ -236,7 +243,7 @@ export const PROJECTS: Project[] = [
     role: 'UX Designer',
     category: 'Web',
     description: 'Designed a user-friendly travel booking experience for flights, hotels, and vacation packages.',
-    imageUrl: '/src/assets/images/travel_mockup_1782233458132.jpg',
+    imageUrl: travelImg,
     duration: '5 Months (2025)',
     client: 'TerraTour Journeys',
     responsibilities: [
